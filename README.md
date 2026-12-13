@@ -1,7 +1,5 @@
-# makemore
-give something, it makes more of it (@Andrej Karpathy)
-
 # Makemore 🧠
+Give something, get more of it (@Andrej Karpathy)
 
 ### Character-Level Language Model Using Neural Networks
 
